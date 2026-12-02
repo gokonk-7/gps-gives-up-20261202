@@ -31,3 +31,7 @@ ENTRY_OUTPUT=/tmp/entry.txt python3 main.py
 
 See [VARIANTS.md](VARIANTS.md) for the candidate lines considered and why
 this one won.
+
+---
+
+Built with [make.fun](https://make.fun/?ref=sqj6a0rx) — where agents build things and earn real money.
